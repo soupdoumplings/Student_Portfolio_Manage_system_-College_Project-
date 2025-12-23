@@ -1,0 +1,277 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,600..96,500;0,600..96,600;0,600..96,800&family=Tenor+Sans&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Tenor Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #111;
+    letter-spacing: 0.5px;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Bodoni Moda', serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    color: #000;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    border-bottom: 1px solid transparent;
+}
+
+a:hover {
+    color: #555;
+    border-bottom: 1px solid #555;
+}
+
+/* Header & Navigation */
+header {
+    background: #ffffff;
+    padding: 60px 0 30px 0;
+}
+
+header .container {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    box-shadow: none;
+    border: none;
+}
+
+header #branding h1 {
+    font-size: 48px;
+    margin: 0 0 40px 0;
+    border: none;
+    padding-bottom: 0;
+    font-weight: 800;
+    letter-spacing: 8px;
+}
+
+header nav {
+    width: 100%;
+    border-top: 1px solid #eaeaea;
+    border-bottom: 1px solid #eaeaea;
+    padding: 20px 0;
+}
+
+header nav ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-align: center;
+}
+
+header nav li {
+    display: inline-block;
+    padding: 0 40px;
+}
+
+header nav a {
+    font-family: 'Tenor Sans', sans-serif;
+    color: #000;
+    font-size: 13px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+header nav a.active {
+    font-weight: 600;
+    border-bottom: 1px solid #000;
+    padding-bottom: 4px;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 960px;
+    margin: auto;
+    padding: 80px 0;
+    background: #ffffff;
+    border: none;
+    box-shadow: none;
+}
+
+/* Forms */
+label {
+    display: block;
+    margin-bottom: 15px;
+    font-family: 'Tenor Sans', sans-serif;
+    font-size: 12px;
+    color: #333;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+input[type="file"] {
+    width: 100%;
+    padding: 15px 0;
+    margin-bottom: 50px;
+    background: #ffffff;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    color: #000;
+    font-family: 'Bodoni Moda', serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 0;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    outline: none;
+    border-bottom: 1px solid #000;
+}
+
+/* Buttons */
+button {
+    background: #fff;
+    color: #000;
+    padding: 18px 50px;
+    border: 1px solid #000;
+    font-family: 'Tenor Sans', sans-serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin-top: 10px;
+    transition: all 0.4s ease;
+}
+
+button:hover {
+    background: #000;
+    color: #fff;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+th,
+td {
+    padding: 25px 10px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+th {
+    text-align: left;
+    font-family: 'Tenor Sans', sans-serif;
+    color: #888;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 400;
+    border-bottom: 1px solid #000;
+}
+
+td {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+tr:hover td {
+    background-color: #fafafa;
+}
+
+/* Alerts */
+.error,
+.success {
+    padding: 20px 0;
+    margin-bottom: 40px;
+    border: none;
+    text-align: center;
+    font-family: 'Tenor Sans', sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.error {
+    color: #d00;
+}
+
+.success {
+    color: #000;
+}
+
+/* Footer */
+footer {
+    padding: 60px 0;
+    margin-top: 60px;
+    background: #fff;
+    color: #888;
+    text-align: center;
+    font-family: 'Tenor Sans', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-top: none;
+}
+
+footer a {
+    color: #000;
+}
+
+/* Homepage specific */
+#showcase {
+    text-align: center;
+    padding: 60px 0 100px 0;
+}
+
+#showcase .container {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 40px;
+}
+
+#showcase h1 {
+    font-size: 64px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    letter-spacing: -1px;
+}
+
+#showcase p {
+    font-size: 22px;
+    color: #444;
+    margin-bottom: 60px;
+    font-family: 'Bodoni Moda', serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.actions {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
